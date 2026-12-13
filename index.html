@@ -156,6 +156,50 @@
       gap: 10px;
     }
 
+    .hero p.hero-note {
+      margin: 14px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .hero p.hero-note a {
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .callout {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--accent-soft);
+      border: 1px solid #ecc6b0;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    .callout-text {
+      flex: 1 1 260px;
+      min-width: 0;
+    }
+
+    .callout-text strong {
+      display: block;
+      font-size: 15.5px;
+      letter-spacing: -0.01em;
+    }
+
+    .callout-text span {
+      display: block;
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
     section {
       padding: 44px 0;
       border-bottom: 1px solid var(--line);
@@ -372,8 +416,11 @@
       <div class="hero-actions">
         <a class="btn btn-primary" href="#quote">무료 견적 문의하기</a>
         <a class="btn btn-secondary" href="https://m.blog.naver.com/fillmore8809" target="_blank" rel="noopener">시공 사례 블로그 보기</a>
-        <a class="btn btn-secondary" href="tel:010-6365-1633">010-6365-1633 전화하기</a>
+        <a class="btn btn-secondary" href="tel:010-6365-1633">📞 빠른 전화 문의 · 010-6365-1633</a>
       </div>
+      <p class="hero-note">
+        빠른 문의나 급한 현장 상담은 전화(<a href="tel:010-6365-1633">010-6365-1633</a>)로 바로 가능합니다.
+      </p>
     </div>
 
     <section>
@@ -458,6 +505,14 @@
     <section id="quote" style="border-bottom:none;">
       <div class="sec-num">03 / ESTIMATE</div>
       <h2 class="sec-title">간편 견적 문의</h2>
+
+      <div class="callout">
+        <div class="callout-text">
+          <strong>빠른 문의는 전화(010-6365-1633)로 바로 가능합니다.</strong>
+          <span>폼 작성 없이 바로 상담받고 싶으시면 전화 주세요. 급한 현장 상담도 전화로 문의하실 수 있습니다.</span>
+        </div>
+        <a class="btn btn-primary" href="tel:010-6365-1633">📞 010-6365-1633 전화 문의</a>
+      </div>
 
       <iframe name="gf_target" id="gf_target" style="display:none;"></iframe>
 
